@@ -8,9 +8,9 @@ public class modulo {
 
     private List<Estudiante> listaEstudiantes = new ArrayList<Estudiante> ();
 
-    private List<profesor> listaModulos = new ArrayList<profesor> ();
+    private List<profesor> listaProfesor = new ArrayList<profesor> ();
 
-    private List<departamento> listaModulos = new ArrayList<departamento> ();
+    private List<departamento> listaModulos= new ArrayList<departamento> ();
 
     public void setNombre(final String value) {
         // Automatically generated method. Please delete this comment before entering specific code.
